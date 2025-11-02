@@ -18,7 +18,8 @@
 - [단위 테스트 결과서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/2%E2%80%902.-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC%EC%84%9C)
 
 ### 3. 프론트엔드 설계 및 구축
-- [UI/UX 단위 테스트 결과서](./UI-UX-단위-테스트-결과서)
+
+- [UI/UX 단위 테스트 결과서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/3%E2%80%901-UX-UI-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC%EC%84%9C)
 
 ### 4. 시스템 통합
 - [통합 테스트 결과서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/4.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%86%B5%ED%95%A9#1-%EB%B0%B0%ED%8F%AC-%ED%9B%84-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC%EC%84%9C)
