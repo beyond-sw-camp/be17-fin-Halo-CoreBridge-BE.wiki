@@ -6,7 +6,7 @@
 ---
 
 ### 1. 프로젝트 기획
-- [프로젝트 기획서](./1.프로젝트-기획서)
+- [프로젝트 기획서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [요구사항 정의서](./요구사항-정의서)
 - [시스템 아키텍처 설계서](./시스템-아키텍처-설계서)
 - [WBS](./WBS)
