@@ -21,5 +21,5 @@
 - [UI/UX 단위 테스트 결과서](./UI-UX-단위-테스트-결과서)
 
 ### 4. 시스템 통합
-- [통합 테스트 결과서](./통합-테스트-결과서)
-- [CI/CD 계획서](./CI-CD-계획서)
+- [통합 테스트 결과서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/4.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%86%B5%ED%95%A9#1-%EB%B0%B0%ED%8F%AC-%ED%9B%84-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC%EC%84%9C)
+- [CI/CD 계획서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/4.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%86%B5%ED%95%A9#2-cicd-%EA%B3%84%ED%9A%8D%EC%84%9C)
