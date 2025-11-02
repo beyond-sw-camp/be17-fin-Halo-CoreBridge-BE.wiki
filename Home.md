@@ -14,8 +14,8 @@
 - [화면 설계서](./화면-설계서)
 
 ### 2. 백엔드 설계 및 구축
-- [프로그램 사양서](./프로그램-사양서)
-- [단위 테스트 결과서](./단위-테스트-결과서)
+- [프로그램 사양서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/2%E2%80%901.-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%82%AC%EC%96%91%EC%84%9C)
+- [단위 테스트 결과서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/2%E2%80%902.-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%B0%EA%B3%BC%EC%84%9C)
 
 ### 3. 프론트엔드 설계 및 구축
 - [UI/UX 단위 테스트 결과서](./UI-UX-단위-테스트-결과서)
