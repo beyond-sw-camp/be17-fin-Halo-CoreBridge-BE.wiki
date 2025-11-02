@@ -6,12 +6,12 @@
 ---
 
 ### 1. 프로젝트 기획
-- [프로젝트 기획서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [요구사항 정의서](./요구사항-정의서)
-- [시스템 아키텍처 설계서](./시스템-아키텍처-설계서)
-- [WBS](./WBS)
-- [ERD](./ERD)
-- [화면 설계서](./화면-설계서)
+- [프로젝트 기획서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1%E2%80%901.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [요구사항 정의서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1%E2%80%902.-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [시스템 아키텍처 설계서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1%E2%80%903.-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
+- [WBS](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1%E2%80%904.-WBS)
+- [ERD](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1%E2%80%905.-ERD)
+- [화면 설계서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/1%E2%80%906.-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C)
 
 ### 2. 백엔드 설계 및 구축
 - [프로그램 사양서](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/2%E2%80%901.-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%82%AC%EC%96%91%EC%84%9C)
