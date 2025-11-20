@@ -1,1 +1,0 @@
-[채용 공고 목록 조회 ElasticSearch 도입](https://github.com/beyond-sw-camp/be17-fin-Halo-CoreBridge-BE/wiki/5.-%EC%A0%9C-2%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%A0%EB%8F%84%ED%99%94#5-1-%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0-%EC%A1%B0%ED%9A%8C-%EC%97%98%EB%9D%BC%EC%8A%A4%ED%8B%B1-%EC%84%9C%EC%B9%98-%EB%8F%84%EC%9E%85)
